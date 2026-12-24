@@ -1,0 +1,707 @@
+{
+  "exported_at": "2026-12-24T16:50:59.080Z",
+  "results": [
+    {
+      "metric": "pr_cycle_time_seconds",
+      "target_type": "repo",
+      "target_id": "isocpp/CppCoreGuidelines",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 2165805.7448979593,
+      "count": 98
+    },
+    {
+      "metric": "pr_first_review_seconds",
+      "target_type": "repo",
+      "target_id": "isocpp/CppCoreGuidelines",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 209660.64,
+      "count": 25
+    },
+    {
+      "metric": "pr_open_count",
+      "target_type": "repo",
+      "target_id": "isocpp/CppCoreGuidelines",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 5,
+      "count": 5
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 1",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 28925,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 2",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 165033,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 3",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 2149524,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 4",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 566093,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 5",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 2933258,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 6",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 2524864,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 7",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1062423.25,
+      "count": 4
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 8",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 73033,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 9",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 23768666,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 10",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 962193,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 11",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 91538.6,
+      "count": 5
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 12",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 159672,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 13",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1320806,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 14",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 67436,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 15",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 220,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 16",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 629981,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 17",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 16002,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 18",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 30135,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 19",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 352870,
+      "count": 2
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 20",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 38388,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 21",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1925228,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 22",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 25796,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 23",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 5234615,
+      "count": 14
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 24",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1161478.5,
+      "count": 6
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 25",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 7241966,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 26",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 3046536,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 27",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 5057754,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 28",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 315538.3333333333,
+      "count": 3
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 29",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 9281,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 30",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 3258,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 31",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 28715,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 32",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 23182,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 33",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 5851,
+      "count": 2
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 34",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1074752,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 35",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 161559.66666666666,
+      "count": 3
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 36",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 589336,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 37",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 569575,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 38",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 6464649,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 39",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 558132.5,
+      "count": 2
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 40",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1353428.6666666667,
+      "count": 3
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 41",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 22189,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 42",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 2935366.5,
+      "count": 2
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 43",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 4284269,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 44",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 2569962,
+      "count": 6
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 45",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 21677.5,
+      "count": 2
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 46",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 6833034,
+      "count": 2
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 47",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1226246,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 48",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1209963,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 49",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 2910,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 50",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 3024572,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 51",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 42650,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 52",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1225311.5,
+      "count": 2
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 53",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 10469,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 54",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 6082987,
+      "count": 1
+    },
+    {
+      "metric": "pr_cycle_time_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 55",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 5111746,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 4",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 574,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 7",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1440483,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 16",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 204,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 20",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 649,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 22",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 14132,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 23",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 8233.57142857143,
+      "count": 7
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 24",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 3337187,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 25",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 340,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 28",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 94050,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 31",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 12892,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 40",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 978,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 43",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 3201,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 44",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 52475.8,
+      "count": 5
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 47",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 9150,
+      "count": 1
+    },
+    {
+      "metric": "pr_first_review_seconds_by_author",
+      "target_type": "developer",
+      "target_id": "Developer 48",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 7662,
+      "count": 1
+    },
+    {
+      "metric": "commit_count_per_developer",
+      "target_type": "developer",
+      "target_id": "Developer 9",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1,
+      "count": 1
+    },
+    {
+      "metric": "commit_count_per_developer",
+      "target_type": "developer",
+      "target_id": "Developer 25",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1,
+      "count": 1
+    },
+    {
+      "metric": "commit_count_per_developer",
+      "target_type": "developer",
+      "target_id": "Developer 27",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1,
+      "count": 1
+    },
+    {
+      "metric": "commit_count_per_developer",
+      "target_type": "developer",
+      "target_id": "Developer 42",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1,
+      "count": 1
+    },
+    {
+      "metric": "commit_count_per_developer",
+      "target_type": "developer",
+      "target_id": "Developer 43",
+      "window_start": "2021-12-25T16:49:04.782189+00:00",
+      "window_end": "2026-12-24T16:49:04.782189+00:00",
+      "value": 1,
+      "count": 1
+    }
+  ]
+}
