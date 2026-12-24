@@ -49,12 +49,12 @@ Automation below.
 ## 📊 Current Metrics
 
 `compute_metrics.py` aggregates the JSONL fallback with pandas and
-emits 16 metric types per run:
+emits 17 PR and commit metric types per run:
 
 ### 🟦 Flow
 
 -   pr_cycle_time_seconds (+ by_author)
--   pr_first_review_seconds
+-   pr_first_review_seconds (+ by_author)
 -   pr_avg_review_count
 -   pr_approval_rate
 
@@ -116,6 +116,7 @@ Create `.env`:
 
 ``` env
 GITHUB_TOKEN=your_token_here
+ANON_ID_SALT=a_long_random_value
 ```
 
 ------------------------------------------------------------------------
@@ -139,6 +140,53 @@ python manage.py compute_metrics --days 30
 ## 📡 API
 
 `/metrics/?metric=pr_cycle_time_seconds`
+
+------------------------------------------------------------------------
+
+## 🖥️ React Dashboard
+
+A small React app in `frontend/` that reads the metrics API.
+
+![Dashboard with summary cards, two bar charts and a developer table](docs/dashboard.png)
+
+It shows:
+
+-   Summary cards: merged PRs, open PRs, average PR cycle time, average
+    time to first review
+-   Two bar charts by PR author: cycle time and wait for first review,
+    with the repo average as a dashed line
+-   A table of developers, and a filter that applies to the charts and
+    the table
+
+Developers appear as "Developer 1", "Developer 2" and so on. The order
+is not a ranking.
+
+**Run it.** Needs Node 22.12+ (22.x) or 24+. Start Django in one terminal:
+
+``` bash
+python manage.py runserver
+```
+
+Start the frontend in another, then open http://localhost:5173:
+
+``` bash
+cd frontend
+npm install
+npm run dev
+```
+
+**Tests:** `python manage.py test` for the backend, and `npm test` in
+`frontend/` for the dashboard.
+
+**Demo mode:** if the API does not answer, the dashboard loads
+`frontend/public/data/metrics.json`, a saved snapshot with no names,
+emails or hashed IDs, and says so in a banner. To refresh it, start
+Django and run `npm run export-demo` in `frontend/`.
+
+**Known limits:** when MongoDB is not running, each API call waits about
+5 seconds before using the local JSONL files. When MongoDB is running,
+`compute_metrics` writes only 2 metrics there, so most of this dashboard
+will be empty.
 
 ------------------------------------------------------------------------
 
