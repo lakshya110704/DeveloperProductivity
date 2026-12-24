@@ -1,13 +1,14 @@
 # core/management/commands/fetch_github.py
 import os
 import json
-import hashlib
 from datetime import datetime, timedelta, timezone
 from django.core.management.base import BaseCommand
 from django.conf import settings
 from pymongo import MongoClient, errors
 from github import Github
 from pathlib import Path
+
+from core.connectors.identity import get_salt, github_anon_id
 
 # Where to store fallback data if Mongo is unreachable
 BASE_DIR = Path(settings.BASE_DIR)
@@ -47,19 +48,12 @@ def build_commit_doc(
         "author": {
             "login": author_login,
             "email": author_email,
-            "anon_id": anon_id_for_email(author_email),
+            "anon_id": github_anon_id({"login": author_login, "email": author_email}),
         },
         "committed_at": committed_at.isoformat() if committed_at else None,
         "message": message,
         "last_fetched_at": datetime.utcnow().isoformat(),
     }
-
-def anon_id_for_email(email, salt="change_this_secret_salt"):
-    import hashlib
-    h = hashlib.sha256()
-    h.update(((email or "").lower()).encode("utf-8"))
-    h.update(salt.encode("utf-8"))
-    return h.hexdigest()
 
 def try_get_db():
     uri = getattr(settings, "MONGO_URI", None)
@@ -90,6 +84,8 @@ class Command(BaseCommand):
         if not repos:
             self.stderr.write("No repositories configured in REPOS_TO_POLL or passed via --repos. Aborting.")
             return
+
+        get_salt()  # stop before fetching anything if ANON_ID_SALT is missing
 
         g = Github(token)
         db = None
@@ -181,15 +177,16 @@ class Command(BaseCommand):
                 except Exception:
                     author_email = None
 
+                author_login = getattr(pr.user, "login", None)
                 doc = {
                     "provider": "github",
                     "repo_full_name": full_name,
                     "pr_number": pr.number,
                     "title": pr.title,
                     "author": {
-                        "login": getattr(pr.user, "login", None),
+                        "login": author_login,
                         "email": author_email,
-                        "anon_id": anon_id_for_email(author_email),
+                        "anon_id": github_anon_id({"login": author_login, "email": author_email}),
                     },
                     "created_at": pr.created_at,
                     "merged_at": pr.merged_at,
