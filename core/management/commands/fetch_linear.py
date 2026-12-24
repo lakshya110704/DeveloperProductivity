@@ -10,7 +10,7 @@ import requests
 from django.core.management.base import BaseCommand
 from django.conf import settings
 
-from core.connectors.identity import build_identity
+from core.connectors.identity import build_identity, get_salt
 from core.connectors.schema import (
     build_task_doc, STATUS_OPEN, STATUS_IN_PROGRESS, STATUS_DONE, STATUS_CANCELED,
 )
@@ -84,6 +84,8 @@ class Command(BaseCommand):
         if not api_key:
             self.stderr.write("LINEAR_API_KEY not set in settings/.env. Aborting.")
             return
+
+        get_salt()  # stop before fetching anything if ANON_ID_SALT is missing
 
         limit = options.get("limit", 250)
         headers = {"Authorization": api_key, "Content-Type": "application/json"}

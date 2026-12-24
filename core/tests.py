@@ -121,3 +121,9 @@ class AnonIdTests(SimpleTestCase):
     def test_missing_salt_gives_a_clear_error(self):
         with self.assertRaisesMessage(ImproperlyConfigured, "ANON_ID_SALT is not set"):
             github_anon_id({"login": "alice"})
+
+    @override_settings(ANON_ID_SALT="", LINEAR_API_KEY="key", GITHUB_TOKEN="token")
+    def test_fetch_commands_stop_when_the_salt_is_missing(self):
+        for command, options in [("fetch_github", {"repos": "owner/repo"}), ("fetch_linear", {})]:
+            with self.subTest(command), self.assertRaises(ImproperlyConfigured):
+                call_command(command, **options)
