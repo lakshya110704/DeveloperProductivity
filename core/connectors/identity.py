@@ -8,12 +8,35 @@ off anon_id so it's not accidentally another ranking mechanism.
 """
 import hashlib
 
+from django.conf import settings
+from django.core.exceptions import ImproperlyConfigured
 
-def anon_id_for_email(email, salt="change_this_secret_salt"):
-    h = hashlib.sha256()
-    h.update(((email or "").lower()).encode("utf-8"))
-    h.update(salt.encode("utf-8"))
-    return h.hexdigest()
+
+def get_salt():
+    salt = settings.ANON_ID_SALT
+    if not salt:
+        raise ImproperlyConfigured(
+            "ANON_ID_SALT is not set. Add a long random value to .env, for example "
+            "the output of: python -c 'import secrets; print(secrets.token_hex(32))'"
+        )
+    return salt
+
+
+def make_anon_id(value):
+    """Salted SHA-256 of a login or email. None if there is nothing to hash."""
+    if not value:
+        return None
+    return hashlib.sha256((value.lower() + get_salt()).encode("utf-8")).hexdigest()
+
+
+def github_anon_id(author):
+    """
+    Developer ID for a GitHub author dict. Uses the login, because most people
+    hide their email on GitHub. Falls back to the email if there is no login.
+    """
+    if not isinstance(author, dict):
+        return None
+    return make_anon_id(author.get("login") or author.get("email"))
 
 
 def build_identity(*, login=None, email=None, display_name=None):
@@ -21,5 +44,5 @@ def build_identity(*, login=None, email=None, display_name=None):
         "login": login,
         "email": email,
         "display_name": display_name,
-        "anon_id": anon_id_for_email(email or login),
+        "anon_id": make_anon_id(email or login),
     }

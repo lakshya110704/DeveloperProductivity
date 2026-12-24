@@ -23,6 +23,8 @@ from pymongo import MongoClient
 from statistics import mean
 import pandas as pd
 
+from core.connectors.identity import github_anon_id
+
 BASE_DIR = Path(settings.BASE_DIR)
 FALLBACK_DIR = BASE_DIR / "data"
 PULLS_FALLBACK = FALLBACK_DIR / "pull_requests.jsonl"
@@ -83,10 +85,13 @@ def read_pulls_df():
     if not rows:
         return pd.DataFrame()
     df = pd.DataFrame(rows)
+    # Each fetch appends rows, so the same PR can appear many times. Keep the latest.
+    df = df.drop_duplicates(subset=["repo_full_name", "pr_number"], keep="last")
     df["created_at"] = df.get("created_at", pd.Series(dtype=object)).map(parse_iso)
     df["merged_at"] = df.get("merged_at", pd.Series(dtype=object)).map(parse_iso)
     df["closed_at"] = df.get("closed_at", pd.Series(dtype=object)).map(parse_iso)
-    df["author_anon_id"] = df["author"].map(lambda a: (a or {}).get("anon_id") if isinstance(a, dict) else None)
+    # Recomputed from the login, because older rows stored an ID made from the email
+    df["author_anon_id"] = df["author"].map(github_anon_id)
     df["review_count"] = df["reviews"].map(lambda r: len(r) if isinstance(r, list) else 0)
     df["approved"] = df["reviews"].map(
         lambda r: any((rv or {}).get("state") == "APPROVED" for rv in r) if isinstance(r, list) else False
@@ -106,8 +111,9 @@ def read_commits_df():
     if not rows:
         return pd.DataFrame()
     df = pd.DataFrame(rows)
+    df = df.drop_duplicates(subset=["repo_full_name", "sha"], keep="last")
     df["committed_at"] = df.get("committed_at", pd.Series(dtype=object)).map(parse_iso)
-    df["author_anon_id"] = df["author"].map(lambda a: (a or {}).get("anon_id") if isinstance(a, dict) else None)
+    df["author_anon_id"] = df["author"].map(github_anon_id)
     df["message_len"] = df.get("message", "").fillna("").map(len)
     df["date"] = df["committed_at"].map(lambda d: d.date() if pd.notna(d) and d is not None else None)
     return df
@@ -246,6 +252,11 @@ class Command(BaseCommand):
                 if not author:
                     continue
                 snapshots.append(_snapshot("pr_cycle_time_seconds_by_author", "developer", author, g["cycle_time_seconds"].mean(), len(g), window_start, now))
+
+            for author, g in frv.groupby("author_anon_id"):
+                if not author:
+                    continue
+                snapshots.append(_snapshot("pr_first_review_seconds_by_author", "developer", author, g["first_review_seconds"].mean(), len(g), window_start, now))
 
             for author, g in opened.groupby("author_anon_id"):
                 if not author:
